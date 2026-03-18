@@ -1,0 +1,5 @@
+git clone https://github.com/ggerganov/llama.cpp
+cd llama.cpp
+pip install -r requirements.txt
+python convert-hf-to-gguf.py ../mymodel --outfile model.gguf
+./quantize model.gguf model-q4.gguf q4_0
